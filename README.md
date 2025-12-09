@@ -106,13 +106,11 @@ The app is compatible with the Beeper API v1 and uses:
 - **Small displays**: Components specially optimized for WearOS screen sizes
 - **Touch interactions**: Large touch targets for finger navigation
 - **Rotary input**: Support for Crown navigation (in future versions)
-- **Always-on Display**: Optimized for Ambient mode
 - **Haptic Feedback**: Ready for Taptic Engine integration
 
-## Next Steps
 
-- Push notifications for new messages
-- Voice-to-text input
-- Image and file upload
-- Group chat functionality
-- End-to-end encryption
+
+## Known Issues
+- **Sender names**: Sender names in chats are only displayed as 'Unknown Sender'.
+- **Laggy**: It's very laggy and slow.
+- **Not for production**: This repo is only a inspiration for others it's not meant to be a production ready application.
